@@ -12,8 +12,8 @@ import { ModeToggle } from '@/components/mode-toggle';
 import TextCustomizer from '@/components/editor/text-customizer';
 import MobileNav from '@/components/ui/mobile-nav';
 
-import { PlusIcon, ReloadIcon, Sparkles, Upload, Download } from '@radix-ui/react-icons';
-import { Menu } from 'lucide-react';
+import { PlusIcon, ReloadIcon } from '@radix-ui/react-icons';
+import { Menu, Sparkles, Upload, Download } from 'lucide-react';
 
 import { removeBackground } from "@imgly/background-removal";
 
